@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.11](https://github.com/intility/Authorization-Azure-GuestPolicies/compare/v2.2.10...v2.2.11) (2026-11-30)
+
+
+### Bug Fixes
+
+* Bump the minor-patch-updates group with 3 updates ([#80](https://github.com/intility/Authorization-Azure-GuestPolicies/issues/80)) ([5119147](https://github.com/intility/Authorization-Azure-GuestPolicies/commit/5119147b66e9d790c854cb7106cb45cc819154ef))
+
 ## [2.2.10](https://github.com/intility/Authorization-Azure-GuestPolicies/compare/v2.2.9...v2.2.10) (2026-10-26)
 
 
